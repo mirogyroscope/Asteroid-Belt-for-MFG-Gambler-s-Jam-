@@ -26,4 +26,4 @@ Dragon Studio: https://pixabay.com/sound-effects/search/explosion/
 
 "Next Level", Universefield: https://pixabay.com/sound-effects/search/level%20up/
 
-
+Image of space, (Image credit: ESO/Digitized Sky Survey 2. Acknowledgement: Davide De Martin): https://www.space.com/27600-around-a-star-system-space-wallpaper.html
