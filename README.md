@@ -18,12 +18,12 @@ If you enjoy my art, please visit my free website with free assets
 https://game-piggs.com
 
 
-Pixabay: https://pixabay.com/sound-effects/search/fire/
+"Blazing Fire", SoundReality: https://pixabay.com/sound-effects/search/fire/
 
-Pixabay: https://pixabay.com/sound-effects/search/explosion/
+Dragon Studio: https://pixabay.com/sound-effects/search/explosion/
 
-Pixabay: https://pixabay.com/sound-effects/search/shing/
+"Unsheathing Small Knife", freesound_communtiy: https://pixabay.com/sound-effects/search/shing/
 
-Pixabay: https://pixabay.com/sound-effects/search/level%20up/
+"Next Level", Universefield: https://pixabay.com/sound-effects/search/level%20up/
 
 
