@@ -8,6 +8,8 @@ You use WASD or arrow keys to move your spaceship around and to avoid asteroids 
 
 **Credits:**
 
+Code is MIT licensed. Assets are covered by their own licenses, listed below.
+
 I used assets from the following creators and websites:
 
 - "Toy Rocket" (https://skfb.ly/pqnYr) by Kroko.blend is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
