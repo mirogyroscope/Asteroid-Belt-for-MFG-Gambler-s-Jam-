@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://dhw4edap2r0k7"]
+
+[ext_resource type="PackedScene" uid="uid://jmr7qweau7ye" path="res://art/Asteroid_2a.fbx" id="1_aksth"]
+
+[node name="AsteroidModel" type="Node3D" unique_id=455365812]
+
+[node name="Asteroid_2a" parent="." unique_id=750230326 instance=ExtResource("1_aksth")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 0, 0, 0)

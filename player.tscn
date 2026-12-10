@@ -1,0 +1,72 @@
+[gd_scene format=3 uid="uid://dfbk3yvevsme6"]
+
+[ext_resource type="PackedScene" uid="uid://cndtpybexpn0d" path="res://art/toy_rocket.glb" id="1_4flbx"]
+[ext_resource type="Script" uid="uid://cuc0us77gtg1p" path="res://art/rocket.gd" id="1_onrkg"]
+[ext_resource type="AudioStream" uid="uid://dnds7d6u6cmjs" path="res://audio/soundreality-blazing-fire-394355 (1).mp3" id="3_i3pqv"]
+[ext_resource type="AudioStream" uid="uid://w4ctfmpnxfdd" path="res://audio/soundreality-explosion-fx-343683.mp3" id="4_hqtel"]
+[ext_resource type="ArrayMesh" uid="uid://dvcyue8awuoiy" path="res://art/Spectacular Snicket/tinker.obj" id="5_sweqy"]
+[ext_resource type="AudioStream" uid="uid://dv5krenvm5afs" path="res://audio/freesound-community-unsheathingsmallknife-99372_IPQVu3Pi.mp3" id="6_2hs0m"]
+[ext_resource type="AudioStream" uid="uid://dpvk65wgkwgoj" path="res://audio/lucadialessandro-tap-notification-180637.mp3" id="7_1jxqw"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_5kgtu"]
+radius = 2.0
+height = 8.0
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_sweqy"]
+albedo_color = Color(0.13725491, 0.11372549, 0.827451, 1)
+
+[sub_resource type="SphereMesh" id="SphereMesh_5kgtu"]
+material = SubResource("StandardMaterial3D_sweqy")
+radius = 4.0
+height = 10.0
+
+[node name="Player" type="Area3D" unique_id=1044264840]
+collision_mask = 6
+script = ExtResource("1_onrkg")
+
+[node name="Sketchfab_Scene" parent="." unique_id=701551552 instance=ExtResource("1_4flbx")]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=2045791139]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, -3.0954657)
+shape = SubResource("CapsuleShape3D_5kgtu")
+
+[node name="EngineNoise" type="AudioStreamPlayer" parent="." unique_id=1866945450]
+stream = ExtResource("3_i3pqv")
+volume_db = -25.0
+autoplay = true
+parameters/looping = true
+
+[node name="ExplosionNoise" type="AudioStreamPlayer" parent="." unique_id=1634354374]
+stream = ExtResource("4_hqtel")
+volume_db = -10.0
+
+[node name="Tinker" type="MeshInstance3D" parent="." unique_id=41915292]
+transform = Transform3D(0.04, 0, 0, 0, 0.04, 0, 0, 0, 0.04, 0.8422713, 0, 0.024905205)
+mesh = ExtResource("5_sweqy")
+
+[node name="Tinker3" type="MeshInstance3D" parent="." unique_id=1700720680]
+transform = Transform3D(0.04, 0, 0, 0, 0.04, 0, 0, 0, 0.04, -0.15702748, 0.8017056, 0.024905205)
+mesh = ExtResource("5_sweqy")
+
+[node name="Tinker4" type="MeshInstance3D" parent="." unique_id=1341654522]
+transform = Transform3D(0.04, 0, 0, 0, 0.04, 0, 0, 0, 0.04, -0.15702748, -0.8740394, 0.024905205)
+mesh = ExtResource("5_sweqy")
+
+[node name="Tinker2" type="MeshInstance3D" parent="." unique_id=981584245]
+transform = Transform3D(0.04, 0, 0, 0, 0.04, 0, 0, 0, 0.04, -0.9610543, 0, 0.024905205)
+mesh = ExtResource("5_sweqy")
+
+[node name="PlayerShield" type="MeshInstance3D" parent="." unique_id=1920117969]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, -1.661402)
+visible = false
+transparency = 0.7
+mesh = SubResource("SphereMesh_5kgtu")
+
+[node name="ShieldNoise" type="AudioStreamPlayer" parent="." unique_id=1175467842]
+stream = ExtResource("6_2hs0m")
+volume_db = -10.0
+
+[node name="LoseShieldNoise" type="AudioStreamPlayer" parent="." unique_id=549943187]
+stream = ExtResource("7_1jxqw")
+volume_db = -10.0

@@ -1,0 +1,93 @@
+[gd_scene format=3 uid="uid://8his8wx7gpo"]
+
+[ext_resource type="PackedScene" uid="uid://ckx1wmbpyuwda" path="res://ui.tscn" id="1_h2yge"]
+[ext_resource type="PackedScene" uid="uid://dtuprgfi1sfif" path="res://asteroids.tscn" id="1_ig7tw"]
+[ext_resource type="PackedScene" uid="uid://dfbk3yvevsme6" path="res://player.tscn" id="2_0xm2m"]
+[ext_resource type="PackedScene" uid="uid://blfqtcswgpbhg" path="res://shield.tscn" id="3_1bvp3"]
+[ext_resource type="Texture2D" uid="uid://7714q8vvy7w3" path="res://art/HuGGeENt6kGyixe3hT9tnY-1200-80.jpg.webp" id="5_lquwl"]
+
+[sub_resource type="Environment" id="Environment_5kgtu"]
+background_mode = 3
+fog_enabled = true
+fog_light_color = Color(0, 0, 0, 1)
+fog_density = 0.007
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_h2yge"]
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_5kgtu"]
+material = SubResource("StandardMaterial3D_h2yge")
+size = Vector2(60, 24)
+orientation = 2
+
+[node name="Main" type="Node3D" unique_id=1419934713]
+
+[node name="Stars" type="CanvasLayer" parent="." unique_id=1391027891]
+layer = -1
+follow_viewport_enabled = true
+
+[node name="TextureRect" type="TextureRect" parent="Stars" unique_id=1680047525]
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("5_lquwl")
+
+[node name="CanvasLayerForUI" type="CanvasLayer" parent="." unique_id=1431473012]
+
+[node name="UI" parent="CanvasLayerForUI" unique_id=749941993 instance=ExtResource("1_h2yge")]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1994474840]
+environment = SubResource("Environment_5kgtu")
+
+[node name="Player" parent="." unique_id=1584806597 instance=ExtResource("2_0xm2m")]
+
+[node name="Camera" type="Camera3D" parent="." unique_id=2109715187]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 70)
+fov = 30.484919
+
+[node name="Light" type="DirectionalLight3D" parent="." unique_id=345615923]
+transform = Transform3D(0.95645314, 0.15844737, -0.24513648, 0, 0.8398363, 0.54283977, 0.29188606, -0.51920086, 0.80326396, -38.567387, 0.70300126, 30.494993)
+light_energy = 2.0
+
+[node name="Music" type="AudioStreamPlayer" parent="." unique_id=1414338914]
+
+[node name="Shield" parent="." unique_id=1926483516 instance=ExtResource("3_1bvp3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 77.98896, -0.18283844, -62.81178)
+
+[node name="Asteroids" parent="." unique_id=117488125 instance=ExtResource("1_ig7tw")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -20)
+
+[node name="Asteroids2" parent="." unique_id=902172044 instance=ExtResource("1_ig7tw")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.863468, 0, 10.372923)
+
+[node name="Asteroids3" parent="." unique_id=1547464984 instance=ExtResource("1_ig7tw")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 31.707047, 0, -4.7725906)
+
+[node name="Asteroids4" parent="." unique_id=1571923536 instance=ExtResource("1_ig7tw")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.269646, 0, 12.956697)
+
+[node name="Asteroids5" parent="." unique_id=912923527 instance=ExtResource("1_ig7tw")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 32.521774, 0, 30.731691)
+
+[node name="Asteroids6" parent="." unique_id=2142872856 instance=ExtResource("1_ig7tw")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.5713367, 0, 44.387566)
+
+[node name="Asteroids7" parent="." unique_id=1783209842 instance=ExtResource("1_ig7tw")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20.423615, -9.536743e-07, -17.11721)
+
+[node name="Asteroids8" parent="." unique_id=342165933 instance=ExtResource("1_ig7tw")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.2073011, 0, 15.517645)
+
+[node name="Asteroids9" parent="." unique_id=225257008 instance=ExtResource("1_ig7tw")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.524147, 0, -9.479052)
+
+[node name="Asteroids10" parent="." unique_id=1415419996 instance=ExtResource("1_ig7tw")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 33.41864, 0, -43.511246)
+
+[node name="ContextScreen" type="MeshInstance3D" parent="." unique_id=2117983891]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -2, -271.50803)
+visible = false
+transparency = 0.82
+mesh = SubResource("PlaneMesh_5kgtu")
+
+[connection signal="died" from="Player" to="CanvasLayerForUI/UI" method="show_game_over"]
+[connection signal="hasshield" from="Player" to="Shield" method="_on_player_hasshield"]
+[connection signal="lostshield" from="Player" to="Shield" method="_on_player_lostshield"]

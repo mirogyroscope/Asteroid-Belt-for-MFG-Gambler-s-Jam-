@@ -1,0 +1,54 @@
+[gd_scene format=3 uid="uid://bjmokwa60i7xw"]
+
+[ext_resource type="Script" uid="uid://du67b7ka2p4vd" path="res://home.gd" id="1_tt30a"]
+
+[node name="Home" type="Control" unique_id=446392431]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_tt30a")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=929333157]
+layout_mode = 0
+offset_right = 1161.0
+offset_bottom = 656.0
+color = Color(1, 0.3534237, 0.20710835, 1)
+
+[node name="Title" type="RichTextLabel" parent="." unique_id=1147023736]
+layout_mode = 0
+offset_left = 258.0
+offset_top = -16.0
+offset_right = 926.0
+offset_bottom = 123.0
+theme_override_font_sizes/normal_font_size = 90
+text = "Asteroid Belt"
+horizontal_alignment = 1
+
+[node name="MyName" type="Label" parent="." unique_id=1943914978]
+layout_mode = 0
+offset_left = 479.0
+offset_top = 90.0
+offset_right = 678.0
+offset_bottom = 132.0
+theme_override_font_sizes/font_size = 30
+text = "Made by Miro"
+
+[node name="RichTextLabel" type="RichTextLabel" parent="." unique_id=805309978]
+layout_mode = 0
+offset_left = 124.0
+offset_top = 147.0
+offset_right = 1039.0
+offset_bottom = 594.0
+theme_override_font_sizes/normal_font_size = 37
+text = "Hey guys! This is my submission for the MFG Gambler's Jam. It's a game where you have to weave your spaceship between asteroids in the asteroid belt, to try and make it through as far as possible. However, your we're CRANKING UP the speed and your spaceship goes faster and faster! You can use WASD or ARROW KEYS. Have fun!"
+
+[node name="Label" type="Label" parent="." unique_id=398438360]
+layout_mode = 0
+offset_left = 342.0
+offset_top = 551.0
+offset_right = 817.0
+offset_bottom = 586.0
+theme_override_font_sizes/font_size = 25
+text = "Press anything to continue to the game"
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1861900206]
+anchor_mode = 0

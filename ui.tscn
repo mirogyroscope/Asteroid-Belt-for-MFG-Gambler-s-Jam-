@@ -1,0 +1,166 @@
+[gd_scene format=3 uid="uid://ckx1wmbpyuwda"]
+
+[ext_resource type="Script" uid="uid://btbel501jly07" path="res://ui.gd" id="1_fyqef"]
+[ext_resource type="AudioStream" uid="uid://ccduvykmwqsln" path="res://audio/universfield-next-level-114480.mp3" id="2_m6e0p"]
+
+[node name="UI" type="Control" unique_id=749941993]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_fyqef")
+
+[node name="Title" type="RichTextLabel" parent="." unique_id=1079365672]
+layout_mode = 0
+offset_left = 258.0
+offset_top = -16.0
+offset_right = 926.0
+offset_bottom = 123.0
+theme_override_font_sizes/normal_font_size = 90
+text = "Asteroid Belt"
+horizontal_alignment = 1
+
+[node name="CrankLevel" type="Label" parent="." unique_id=612439285]
+layout_mode = 0
+offset_left = 808.0
+offset_top = 494.0
+offset_right = 1118.0
+offset_bottom = 536.0
+theme_override_font_sizes/font_size = 30
+text = "Crank Level: 1"
+
+[node name="MyName" type="Label" parent="." unique_id=1600636332]
+layout_mode = 0
+offset_left = 479.0
+offset_top = 90.0
+offset_right = 678.0
+offset_bottom = 132.0
+theme_override_font_sizes/font_size = 30
+text = "Made by Miro"
+
+[node name="Score" type="Label" parent="." unique_id=1764728645]
+layout_mode = 0
+offset_left = 501.0
+offset_top = 135.0
+offset_right = 581.0
+offset_bottom = 177.0
+theme_override_font_sizes/font_size = 25
+text = "Distance: 0m"
+horizontal_alignment = 1
+
+[node name="PB" type="Label" parent="." unique_id=1247958230]
+layout_mode = 0
+offset_left = 86.0
+offset_top = 491.0
+offset_right = 237.0
+offset_bottom = 543.0
+theme_override_font_sizes/font_size = 30
+text = "PB:"
+
+[node name="DeathScreen" type="Control" parent="." unique_id=2114332995]
+visible = false
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="ColorRect" type="ColorRect" parent="DeathScreen" unique_id=644642617]
+layout_mode = 0
+offset_left = 201.0
+offset_top = 172.0
+offset_right = 985.0
+offset_bottom = 485.0
+color = Color(1, 0.16078432, 0.22352941, 0.5058824)
+
+[node name="GameOver" type="RichTextLabel" parent="DeathScreen" unique_id=1089479291]
+layout_mode = 0
+offset_left = 229.0
+offset_top = 180.0
+offset_right = 953.0
+offset_bottom = 352.0
+theme_override_font_sizes/normal_font_size = 120
+text = "Game Over!"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Score" type="Label" parent="DeathScreen" unique_id=1065081328]
+layout_mode = 0
+offset_left = 274.0
+offset_top = 315.0
+offset_right = 931.0
+offset_bottom = 378.0
+theme_override_font_sizes/font_size = 45
+text = "Score: "
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Instructions" type="Label" parent="DeathScreen" unique_id=1207091446]
+layout_mode = 0
+offset_left = 363.0
+offset_top = 417.0
+offset_right = 810.0
+offset_bottom = 459.0
+theme_override_font_sizes/font_size = 30
+text = "Press space or enter to restart!"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="PB" type="Label" parent="DeathScreen" unique_id=1436916931]
+layout_mode = 0
+offset_left = 398.0
+offset_top = 364.0
+offset_right = 790.0
+offset_bottom = 427.0
+theme_override_font_sizes/font_size = 45
+text = "PB:"
+horizontal_alignment = 1
+
+[node name="PBScreen" type="Control" parent="." unique_id=7768810]
+visible = false
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="ColorRect" type="ColorRect" parent="PBScreen" unique_id=1010362216]
+layout_mode = 0
+offset_left = 201.0
+offset_top = 172.0
+offset_right = 985.0
+offset_bottom = 485.0
+color = Color(0, 0.6666667, 0.043137256, 0.6156863)
+
+[node name="GameOver" type="RichTextLabel" parent="PBScreen" unique_id=1511184887]
+layout_mode = 0
+offset_left = 229.0
+offset_top = 180.0
+offset_right = 953.0
+offset_bottom = 352.0
+theme_override_font_sizes/normal_font_size = 120
+text = "New PB!"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Score" type="Label" parent="PBScreen" unique_id=887743956]
+layout_mode = 0
+offset_left = 274.0
+offset_top = 339.0
+offset_right = 931.0
+offset_bottom = 402.0
+theme_override_font_sizes/font_size = 45
+text = "Score: "
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Instructions" type="Label" parent="PBScreen" unique_id=666686378]
+layout_mode = 0
+offset_left = 363.0
+offset_top = 417.0
+offset_right = 810.0
+offset_bottom = 459.0
+theme_override_font_sizes/font_size = 30
+text = "Press space or enter to restart!"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="LevelUpSFX" type="AudioStreamPlayer" parent="." unique_id=1121633579]
+stream = ExtResource("2_m6e0p")
+volume_db = -20.0
