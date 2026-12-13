@@ -6,12 +6,14 @@ var y_lower_limit = -14
 var mov_speed = 15#25
 var move_speed_increase = 3.5
 var rocket_angle = 0.4
-var turn_speed = 2
+var turn_speed = 2.0
 var has_shield = false
 var dead = false
 var time = 0
 var speed = 10
 var crank_level = 1
+var target = Vector3(0,0,0)
+var lerp_speed = 0.3
 
 signal died
 signal hasshield
@@ -28,7 +30,7 @@ func _process(delta: float) -> void:
 	if not dead:
 		move(delta)
 		time += delta
-		if time >= 10.0:
+		if time >= 7.5:
 			speed += 10
 			crank_level += 1
 			time = 0
@@ -43,31 +45,31 @@ func move(delta: float): # needs smoothing
 	# need to add smoothing!
 	if position.x > - x_limit:
 		if Input.is_action_pressed("left"):
-			position.x -= (mov_speed + move_speed_increase * crank_level) * delta# * crank_level
+			target.x -= (mov_speed + move_speed_increase * crank_level) * delta# * crank_level
 			rotation.y = lerp_angle(rotation.y, rocket_angle, delta * turn_speed)
 	
 	if position.x < x_limit:
 		if Input.is_action_pressed("right"):
-			position.x += (mov_speed + move_speed_increase * crank_level) * delta# * crank_level
+			target.x += (mov_speed + move_speed_increase * crank_level) * delta# * crank_level
 			rotation.y = lerp_angle(rotation.y, - rocket_angle, delta * turn_speed)
 	
 	if position.y < y_upper_limit:
 		if Input.is_action_pressed("up"):
-			position.y += (mov_speed + move_speed_increase * crank_level) * delta# * crank_level
+			target.y += (mov_speed + move_speed_increase * crank_level) * delta# * crank_level
 			rotation.x = lerp_angle(rotation.x, rocket_angle, delta * turn_speed)
 	
 	if position.y > y_lower_limit:
 		if Input.is_action_pressed("down"):
-			position.y -= (mov_speed + move_speed_increase * crank_level) * delta
+			target.y -= (mov_speed + move_speed_increase * crank_level) * delta
 			rotation.x = lerp_angle(rotation.x, - rocket_angle, delta * turn_speed)
 		
 	if not InputMap.get_actions().any(Input.is_action_pressed):
 		rotation.x = lerp_angle(rotation.x, 0, delta * turn_speed)
 		rotation.y = lerp_angle(rotation.y, 0, delta * turn_speed)
-
+		
+	position = lerp(position, target, lerp_speed)
 	# this will make the rocket twist a bit in the direction it is moving.
 	# will need to lerp or smth to make it smooth
-	pass
 
 func _on_area_entered(area):
 	if area.is_in_group("asteroid"): # if you hit an asteroid

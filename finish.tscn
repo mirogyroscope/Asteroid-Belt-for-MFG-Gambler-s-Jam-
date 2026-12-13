@@ -1,0 +1,54 @@
+[gd_scene format=3 uid="uid://bhc5s2ehex86v"]
+
+[ext_resource type="Script" uid="uid://bni780l5ksgji" path="res://finish.gd" id="1_yp4eo"]
+
+[node name="Home" type="Control" unique_id=446392431]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_yp4eo")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=929333157]
+layout_mode = 0
+offset_right = 1161.0
+offset_bottom = 656.0
+color = Color(1, 0.3534237, 0.20710835, 1)
+
+[node name="Title" type="RichTextLabel" parent="." unique_id=1147023736]
+layout_mode = 0
+offset_left = 258.0
+offset_top = -16.0
+offset_right = 926.0
+offset_bottom = 123.0
+theme_override_font_sizes/normal_font_size = 90
+text = "Asteroid Belt"
+horizontal_alignment = 1
+
+[node name="MyName" type="Label" parent="." unique_id=1943914978]
+layout_mode = 0
+offset_left = 479.0
+offset_top = 90.0
+offset_right = 678.0
+offset_bottom = 132.0
+theme_override_font_sizes/font_size = 30
+text = "Made by Miro"
+
+[node name="RichTextLabel" type="RichTextLabel" parent="." unique_id=805309978]
+layout_mode = 0
+offset_left = 108.0
+offset_top = 188.0
+offset_right = 1056.0
+offset_bottom = 635.0
+theme_override_font_sizes/normal_font_size = 37
+text = "You made it through! You managed to pilot your spaceship through 11 levels of fast asteroids, and you survived! Great work, and thank you for playing through my entire game, it means a lot to me."
+
+[node name="Label" type="Label" parent="." unique_id=398438360]
+layout_mode = 0
+offset_left = 242.0
+offset_top = 499.0
+offset_right = 815.0
+offset_bottom = 534.0
+theme_override_font_sizes/font_size = 25
+text = "Press SPACE or ENTER if you want to play again!"
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1861900206]
+anchor_mode = 0

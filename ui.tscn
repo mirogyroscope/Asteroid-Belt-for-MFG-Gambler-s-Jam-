@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://btbel501jly07" path="res://ui.gd" id="1_fyqef"]
 [ext_resource type="AudioStream" uid="uid://ccduvykmwqsln" path="res://audio/universfield-next-level-114480.mp3" id="2_m6e0p"]
+[ext_resource type="AudioStream" uid="uid://uxsh3aift7dg" path="res://audio/universfield-level-up-08-402152.mp3" id="3_27fn8"]
 
 [node name="UI" type="Control" unique_id=749941993]
 layout_mode = 3
@@ -19,15 +20,6 @@ offset_bottom = 123.0
 theme_override_font_sizes/normal_font_size = 90
 text = "Asteroid Belt"
 horizontal_alignment = 1
-
-[node name="CrankLevel" type="Label" parent="." unique_id=612439285]
-layout_mode = 0
-offset_left = 808.0
-offset_top = 494.0
-offset_right = 1118.0
-offset_bottom = 536.0
-theme_override_font_sizes/font_size = 30
-text = "Crank Level: 1"
 
 [node name="MyName" type="Label" parent="." unique_id=1600636332]
 layout_mode = 0
@@ -161,6 +153,216 @@ text = "Press space or enter to restart!"
 horizontal_alignment = 1
 vertical_alignment = 1
 
+[node name="FinishScreen" type="Control" parent="." unique_id=1764187564]
+visible = false
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="ColorRect" type="ColorRect" parent="FinishScreen" unique_id=114324678]
+layout_mode = 0
+offset_left = 201.0
+offset_top = 172.0
+offset_right = 985.0
+offset_bottom = 485.0
+color = Color(0.3071767, 0.51605433, 1, 0.6156863)
+
+[node name="GameOver" type="RichTextLabel" parent="FinishScreen" unique_id=865145588]
+layout_mode = 0
+offset_left = 210.0
+offset_top = 156.0
+offset_right = 978.0
+offset_bottom = 328.0
+theme_override_font_sizes/normal_font_size = 120
+text = "You finished!"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Instructions" type="Label" parent="FinishScreen" unique_id=573094159]
+layout_mode = 0
+offset_left = 318.0
+offset_top = 431.0
+offset_right = 813.0
+offset_bottom = 473.0
+theme_override_font_sizes/font_size = 30
+text = "Press space or enter to play again!"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="RichTextLabel" type="RichTextLabel" parent="FinishScreen" unique_id=1956504224]
+layout_mode = 0
+offset_left = 255.0
+offset_top = 322.0
+offset_right = 970.0
+offset_bottom = 428.0
+theme_override_font_sizes/normal_font_size = 30
+text = "Great work, and thank you for playing through my entire game, it means a lot to me."
+
 [node name="LevelUpSFX" type="AudioStreamPlayer" parent="." unique_id=1121633579]
 stream = ExtResource("2_m6e0p")
 volume_db = -20.0
+
+[node name="Crank" type="Control" parent="." unique_id=60825457]
+anchors_preset = 0
+offset_left = 877.0
+offset_top = 451.0
+offset_right = 917.0
+offset_bottom = 491.0
+scale = Vector2(2, 2)
+
+[node name="Marker2D" type="Marker2D" parent="Crank" unique_id=1783238357]
+position = Vector2(13, 15)
+
+[node name="1" type="Label" parent="Crank" unique_id=1622303166]
+layout_mode = 0
+offset_left = -26.0
+offset_top = 3.0
+offset_right = 14.0
+offset_bottom = 26.0
+text = "1"
+
+[node name="2" type="Label" parent="Crank" unique_id=1576622696]
+layout_mode = 0
+offset_left = -20.0
+offset_top = -16.0
+offset_right = 20.0
+offset_bottom = 7.0
+text = "2"
+
+[node name="3" type="Label" parent="Crank" unique_id=1120787157]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 3.065
+anchor_top = -1.248
+anchor_right = 3.065
+anchor_bottom = -1.248
+offset_left = -128.6
+offset_top = 23.920002
+offset_right = -88.600006
+offset_bottom = 46.920002
+text = "3"
+
+[node name="4" type="Label" parent="Crank" unique_id=245368473]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 3.065
+anchor_top = -1.248
+anchor_right = 3.065
+anchor_bottom = -1.248
+offset_left = -112.600006
+offset_top = 21.920002
+offset_right = -72.600006
+offset_bottom = 44.920002
+text = "4"
+
+[node name="5" type="Label" parent="Crank" unique_id=124531728]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 3.065
+anchor_top = -1.248
+anchor_right = 3.065
+anchor_bottom = -1.248
+offset_left = -95.600006
+offset_top = 24.920002
+offset_right = -55.600006
+offset_bottom = 47.920002
+text = "5"
+
+[node name="6" type="Label" parent="Crank" unique_id=1353255329]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 3.065
+anchor_top = -1.248
+anchor_right = 3.065
+anchor_bottom = -1.248
+offset_left = -81.600006
+offset_top = 33.920006
+offset_right = -41.600006
+offset_bottom = 56.920006
+text = "6"
+
+[node name="7" type="Label" parent="Crank" unique_id=1312781170]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 3.065
+anchor_top = -1.248
+anchor_right = 3.065
+anchor_bottom = -1.248
+offset_left = -77.600006
+offset_top = 52.920002
+offset_right = -37.600006
+offset_bottom = 75.92
+text = "7"
+
+[node name="8" type="Label" parent="Crank" unique_id=605784706]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 3.065
+anchor_top = -1.248
+anchor_right = 3.065
+anchor_bottom = -1.248
+offset_left = -82.600006
+offset_top = 69.92
+offset_right = -42.600006
+offset_bottom = 92.92
+text = "8"
+
+[node name="9" type="Label" parent="Crank" unique_id=1165283270]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 3.065
+anchor_top = -1.248
+anchor_right = 3.065
+anchor_bottom = -1.248
+offset_left = -93.600006
+offset_top = 82.92
+offset_right = -53.600006
+offset_bottom = 105.92
+text = "9"
+
+[node name="10" type="Label" parent="Crank" unique_id=212596874]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 3.065
+anchor_top = -1.248
+anchor_right = 3.065
+anchor_bottom = -1.248
+offset_left = -118.600006
+offset_top = 84.92
+offset_right = -78.600006
+offset_bottom = 107.92
+text = "10"
+
+[node name="11" type="Label" parent="Crank" unique_id=1938065249]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 3.065
+anchor_top = -1.248
+anchor_right = 3.065
+anchor_bottom = -1.248
+offset_left = -140.6
+offset_top = 79.92
+offset_right = -100.600006
+offset_bottom = 102.92
+text = "11"
+
+[node name="ColorRect" type="ColorRect" parent="Crank" unique_id=645116902]
+layout_mode = 0
+offset_left = -10.0
+offset_top = 13.0
+offset_right = 15.0
+offset_bottom = 18.0
+pivot_offset = Vector2(25, 2.5)
+
+[node name="FinishSFX" type="AudioStreamPlayer" parent="." unique_id=833724721]
+stream = ExtResource("3_27fn8")
+volume_db = -20.0
+
+[node name="Label" type="Label" parent="." unique_id=1066153693]
+layout_mode = 0
+offset_left = 822.0
+offset_top = 350.0
+offset_right = 1022.0
+offset_bottom = 392.0
+theme_override_font_sizes/font_size = 30
+text = "Crank Level"

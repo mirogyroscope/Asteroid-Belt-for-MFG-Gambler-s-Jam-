@@ -12,13 +12,6 @@ fog_enabled = true
 fog_light_color = Color(0, 0, 0, 1)
 fog_density = 0.007
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_h2yge"]
-
-[sub_resource type="PlaneMesh" id="PlaneMesh_5kgtu"]
-material = SubResource("StandardMaterial3D_h2yge")
-size = Vector2(60, 24)
-orientation = 2
-
 [node name="Main" type="Node3D" unique_id=1419934713]
 
 [node name="Stars" type="CanvasLayer" parent="." unique_id=1391027891]
@@ -81,12 +74,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.524147, 0, -9.479052)
 
 [node name="Asteroids10" parent="." unique_id=1415419996 instance=ExtResource("1_ig7tw")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 33.41864, 0, -43.511246)
-
-[node name="ContextScreen" type="MeshInstance3D" parent="." unique_id=2117983891]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -2, -271.50803)
-visible = false
-transparency = 0.82
-mesh = SubResource("PlaneMesh_5kgtu")
 
 [connection signal="died" from="Player" to="CanvasLayerForUI/UI" method="show_game_over"]
 [connection signal="hasshield" from="Player" to="Shield" method="_on_player_hasshield"]
