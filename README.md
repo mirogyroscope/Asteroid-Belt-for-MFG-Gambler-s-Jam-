@@ -14,12 +14,6 @@ I used assets from the following creators and websites:
 
 - "Toy Rocket" (https://skfb.ly/pqnYr) by Kroko.blend is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
 
-Free models from Game Piggs creator.
-If you enjoy my art, please visit my free website with free assets
-
-https://game-piggs.com
-
-
 - "Blazing Fire", SoundReality: https://pixabay.com/sound-effects/search/fire/
 
 - Dragon Studio: https://pixabay.com/sound-effects/search/explosion/
