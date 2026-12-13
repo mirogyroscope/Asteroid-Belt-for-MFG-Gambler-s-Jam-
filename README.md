@@ -1,6 +1,6 @@
 # My game
 
-This is my game that I made for the MFG Gambler's Jam. In it you play as a spaceship, trying to venture as far as possible into the asteroid belt.
+This is my game that I made for the MFG Gambler's Jam. In it you play as a spaceship, trying to venture through 11 levels of speeding asteroids to escape the asteroid belt.
 
 **How to play:**
 
